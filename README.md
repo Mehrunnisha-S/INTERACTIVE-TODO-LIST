@@ -21,13 +21,13 @@ This project allows users to create and manage their daily tasks through a clean
 
 #TECHNOLOGIES USED
 
->>-->HTML5 – Structure of the application.
+-->HTML5 – Structure of the application.
 
->>-->CSS3 – Styling and layout.
+-->CSS3 – Styling and layout.
 
->>-->JavaScript – Functionality and interactivity.
+-->JavaScript,typeScript – Functionality and interactivity.
 
->>-->LocalStorage – Storing tasks in the browser
+-->LocalStorage – Storing tasks in the browser
 
 #LIVE WEBSITE LINK
 
