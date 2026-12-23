@@ -31,7 +31,7 @@ This project allows users to create and manage their daily tasks through a clean
 
 #LIVE WEBSITE LINK
 
-https://todolist-1.bolt.host/
+https://interactive-todo-list1.netlify.app/
 
 #HOW TO RUN THE PROJECT
 
